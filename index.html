@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HemantH Tattoo Studio Chandaneswar | Quality Tattoo Work</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#0f0f0f;color:#fff}
+  .top{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;background:#000;border-bottom:1px solid #222;position:sticky;top:0;z-index:10}
+  .logo{font-weight:900;font-size:16px;letter-spacing:.5px}.logo span{color:#ff5a00}
+  .call-btn{background:#ff5a00;color:#fff;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px}
+  .hero{padding:36px 20px 22px;text-align:center;background:linear-gradient(180deg,#1a0f08,#0f0f0f)}
+  .hero small{letter-spacing:3px;color:#ff8a3d;font-size:11px;font-weight:700}
+  .hero h1{font-size:44px;line-height:1.02;margin:12px 0}.hero h1 em{font-style:normal;color:#ff5a00}
+  .hero p{color:#bbb;line-height:1.5;font-size:15px;max-width:480px;margin:0 auto}
+  .badge{display:inline-block;background:#ff5a00;color:#fff;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;margin-top:14px}
+  .btn{display:block;text-align:center;padding:15px;border-radius:999px;text-decoration:none;font-weight:800;margin:10px 20px}
+  .btn-orange{background:#ff5a00;color:#fff}.btn-white{background:#fff;color:#111}.btn-outline{background:transparent;color:#fff;border:1px solid #333}
+  .section{padding:26px 20px;background:#151515;margin-top:10px;border-radius:4px}
+  .section h2{font-size:26px;margin-bottom:6px}.section p{color:#aaa;line-height:1.6;font-size:14px}
+  input,select,textarea{width:100%;padding:13px;margin-top:10px;border-radius:10px;border:1px solid #333;background:#1e1e1e;color:#fff}
+  label{font-size:13px;color:#ccc;font-weight:700}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .card{background:#1e1e1e;border:1px solid #2a2a2a;border-radius:16px;padding:16px}.card b{font-size:16px}.card p{margin-top:6px}
+  .preview{margin-top:16px;border:1px solid #333;border-radius:16px;overflow:hidden;background:#000;text-align:center}
+  .preview img{width:100%;height:280px;object-fit:cover;display:block}
+  .preview-info{padding:14px;text-align:left;background:#1e1e1e}
+  .mini-btn{display:inline-block;padding:11px 16px;border-radius:999px;font-weight:800;font-size:13px;text-decoration:none;border:none;cursor:pointer;margin:6px 6px 0 0}
+  .calc-box{background:#000;border:1px solid #333;border-radius:16px;padding:18px;margin-top:14px}
+  .price{font-size:32px;font-weight:900;color:#ff5a00;margin-top:12px}
+  .info{background:#000;border:1px solid #333;border-radius:16px;padding:18px;line-height:1.7;font-size:14px}
+  footer{padding:20px;text-align:center;color:#777;font-size:12px}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="logo">HEMANTH <span>TATTOO</span></div>
+  <a class="call-btn" href="tel:+917077203435">Call Now</a>
+</div>
+
+<div class="hero">
+  <small>CHANDANESWAR • TATTOO STUDIO</small>
+  <h1>QUALITY<br><em>TATTOO</em><br>WORK.</h1>
+  <p>Reviewers say the artist creates quality tattoo work. Clean, honest and precise art - near Kali Mandir, Chandaneswar.</p>
+  <div class="badge">★ Quality Work • ★ Trusted Artist</div>
+</div>
+
+<a class="btn btn-orange" href="https://wa.me/917077203435?text=Hi%20HemantH%2C%20I%20want%20to%20book%20a%20tattoo.">BOOK ON WHATSAPP →</a>
+<a class="btn btn-white" href="tel:+917077203435">CALL TO BOOK ↗</a>
+<a class="btn btn-outline" href="#generator">TRY TATTOO GENERATOR ↓</a>
+
+<div class="section">
+  <h2>WHY HEMANTH?</h2>
+  <p>People come here for one reason - quality work. Not rushed, not copied. Your idea, made properly.</p>
+  <div class="cards">
+    <div class="card"><b>✒️ Custom Tattoos</b><p>Designed for you only</p></div>
+    <div class="card"><b>🎯 Quality Work</b><p>Reviewers mention quality</p></div>
+    <div class="card"><b>🛡️ Clean & Safe</b><p>Hygienic setup</p></div>
+    <div class="card"><b>📍 Easy Location</b><p>Opp. Badasarisa High School</p></div>
+  </div>
+  <div style="background:#1e1e1e;border:1px solid #2a2a2a;border-radius:16px;padding:16px;margin-top:14px;line-height:1.6;font-size:14px">
+    <span style="color:#ff8a3d">★★★★★</span><br>
+    "Artist creates quality tattoo work."<br>
+    <small style="color:#888">- Google Review</small>
+  </div>
+</div>
+
+<!-- ============ TATTOO GENERATOR ============ -->
+<div class="section" id="generator">
+  <h2>🎨 Tattoo Idea Generator</h2>
+  <p>Select style and body part. See photo, download it, and send it to us.</p>
+  <label>1. Tattoo Style</label>
+  <select id="genStyle" onchange="updatePreview()">
+    <option value="Minimal">Minimal / Fine Line</option>
+    <option value="Bold Blackwork">Bold Blackwork</option>
+    <option value="Script Name">Script / Name</option>
+    <option value="Realistic">Realistic / Portrait</option>
+    <option value="Color">Color Tattoo</option>
+    <option value="Traditional">Traditional</option>
+  </select>
+  <label>2. Body Part</label>
+  <select id="genPart" onchange="updatePreview()">
+    <option>Arm</option><option>Forearm</option><option>Shoulder</option><option>Wrist</option><option>Neck</option><option>Back</option><option>Chest</option><option>Leg</option>
+  </select>
+  <label>3. Size: <span id="sizeLabel">Medium (4 inch)</span></label>
+  <input type="range" id="genSize" min="1" max="3" value="2" oninput="updatePreview()">
+  <div class="preview">
+    <img id="previewImg" src="https://images.unsplash.com/photo-1611503908501-a5b67b53e3a5?w=800&q=80">
+    <div class="preview-info">
+      <b id="previewTitle">Minimal / Fine Line - Arm</b>
+      <p id="previewDesc">Medium (4 inch) • Quality Work</p>
+      <button class="mini-btn" style="background:#ff5a00;color:#fff" onclick="downloadIdea()">⬇ Download Idea</button>
+      <button class="mini-btn" style="background:#25D366;color:#fff" onclick="sendIdea()">Send on WhatsApp →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PRICE CALCULATOR ============ -->
+<div class="section" id="calculator">
+  <h2>💰 Instant Price Estimate</h2>
+  <p>Get approximate price in 10 seconds.</p>
+  <div class="calc-box">
+    <label>Service</label>
+    <select id="calcService" onchange="calcPrice()">
+      <option value="800">Custom Tattoo - Small</option>
+      <option value="1500">Custom Tattoo - Medium</option>
+      <option value="3500">Custom Tattoo - Large</option>
+      <option value="500">Piercing</option>
+      <option value="1200">Cover-Up</option>
+    </select>
+    <label>Color Type</label>
+    <select id="calcColor" onchange="calcPrice()">
+      <option value="0">Black & Grey - No Extra</option>
+      <option value="500">Color - + ₹500</option>
+      <option value="1000">Full Color / Realistic - + ₹1000</option>
+    </select>
+    <label>Body Part</label>
+    <select id="calcPart" onchange="calcPrice()">
+      <option value="0">Arm / Forearm - Easy</option>
+      <option value="300">Shoulder / Leg - Medium</option>
+      <option value="600">Neck / Chest / Back - Hard</option>
+    </select>
+    <div class="price" id="calcPrice">Estimated Price: ₹800 - ₹1200</div>
+    <p style="color:#888;font-size:12px">Approximate only. Final price depends on final design.</p>
+    <button class="mini-btn" style="background:#ff5a00;color:#fff;width:100%;padding:14px;margin-top:12px" onclick="sendEstimate()">Send This Estimate on WhatsApp →</button>
+  </div>
+</div>
+
+<div class="section" id="booking">
+  <h2>BOOK YOUR SESSION.</h2>
+  <p>Fill this - it will open WhatsApp.</p>
+  <form onsubmit="bookNow(event)">
+    <label>Your Name</label><input id="name" placeholder="Enter your name" required>
+    <label>What do you want?</label><select id="service"><option>Custom Tattoo</option><option>Piercing</option><option>Cover-Up</option></select>
+    <label>Your Idea</label><textarea id="idea" rows="3" placeholder="e.g. small name tattoo..."></textarea>
+    <button type="submit" class="btn btn-orange" style="width:calc(100% - 40px);border:none;cursor:pointer">SEND BOOKING ON WHATSAPP →</button>
+  </form>
+</div>
+
+<div class="section">
+  <div class="info">
+    <b style="color:#ff8a3d">● Open · Closes 10 PM</b><br><br>
+    <b>📍 Visit Us</b><br>
+    Near Kali Mandir,<br>
+    Chandaneswar - Digha Road,<br>
+    Opposite Badasarisa High School,<br>
+    Odisha - 756058<br><br>
+    <b>Instagram:</b> Available on Instagram<br>
+    <a href="https://maps.google.com/?q=HemantH+Tattoo+Studio+Chandaneswar+Digha+Road+Badasarisa+High+School" target="_blank" style="color:#ff8a3d;font-weight:700">OPEN GOOGLE MAPS ↗</a>
+  </div>
+</div>
+
+<footer>© HemantH Tattoo Studio - Chandaneswar<br>Quality Tattoo Work</footer>
+
+<script>
+var IMAGES = {
+  "Minimal": "https://images.unsplash.com/photo-1611503908501-a5b67b53e3a5?w=800&q=80",
+  "Bold Blackwork": "https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=800&q=80",
+  "Script Name": "https://images.unsplash.com/photo-1610595344837-90a6b0b0b0e1?w=800&q=80",
+  "Realistic": "https://images.unsplash.com/photo-1562965436-ff2f8b5b4d0c?w=800&q=80",
+  "Color": "https://images.unsplash.com/photo-1590246814883-57c511e1c5f0?w=800&q=80",
+  "Traditional": "https://images.unsplash.com/photo-1611503908501-a5b67b53e3a5?w=800&q=80"
+};
+var SIZES = ["Small (2 inch)", "Medium (4 inch)", "Large (6 inch+)"];
+function updatePreview(){
+  var style=document.getElementById('genStyle').value;
+  var part=document.getElementById('genPart').value;
+  var idx=document.getElementById('genSize').value-1;
+  document.getElementById('previewImg').src=IMAGES[style];
+  document.getElementById('previewTitle').innerText=style+" - "+part;
+  document.getElementById('sizeLabel').innerText=SIZES[idx];
+  document.getElementById('previewDesc').innerText=SIZES[idx]+" • Quality Work";
+}
+function downloadIdea(){
+  var l=document.createElement('a');l.href=document.getElementById('previewImg').src;l.download="HemantH-Tattoo-Idea.jpg";l.target="_blank";l.click();
+}
+function sendIdea(){
+  var s=document.getElementById('genStyle').value,p=document.getElementById('genPart').value,sz=SIZES[document.getElementById('genSize').value-1];
+  window.open("https://wa.me/917077203435?text=Hi HemantH, I liked this idea.%0AStyle: "+s+"%0ABody Part: "+p+"%0ASize: "+sz,"_blank");
+}
+function calcPrice(){
+  var total=parseInt(document.getElementById('calcService').value)+parseInt(document.getElementById('calcColor').value)+parseInt(document.getElementById('calcPart').value);
+  document.getElementById('calcPrice').innerText="Estimated Price: ₹"+total+" - ₹"+(total+400);
+}
+function sendEstimate(){
+  var s=document.getElementById('calcService').options[document.getElementById('calcService').selectedIndex].text;
+  var price=document.getElementById('calcPrice').innerText;
+  window.open("https://wa.me/917077203435?text="+encodeURIComponent("Hi HemantH, I checked estimate. "+s+" - "+price),"_blank");
+}
+function bookNow(e){
+  e.preventDefault();
+  var n=document.getElementById('name').value,s=document.getElementById('service').value,i=document.getElementById('idea').value;
+  window.open("https://wa.me/917077203435?text=Hi HemantH, I want to book.%0AName: "+encodeURIComponent(n)+"%0AService: "+encodeURIComponent(s)+"%0AIdea: "+encodeURIComponent(i),"_blank");
+}
+calcPrice();
+</script>
+</body>
+</html>
